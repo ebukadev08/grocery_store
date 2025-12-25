@@ -1,0 +1,31 @@
+# Grocery Store
+
+A web application for managing and browsing a grocery store's inventory and products.
+
+## Features
+
+- Product catalog
+- Shopping cart functionality
+- User authentication
+- Order management
+
+## Installation
+
+1. Clone the repository
+2. Install dependencies
+3. Configure environment variables
+4. Run the application
+
+## Usage
+
+Start the application and navigate to `http://localhost:3000`
+
+## Technologies
+
+- Frontend: HTML, CSS, JavaScript
+- Backend: Node.js/Express (or your stack)
+- Database: (Your database choice)
+
+## License
+
+MIT
